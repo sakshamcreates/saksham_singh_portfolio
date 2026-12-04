@@ -18,26 +18,32 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  // ── Featured Projects ──────────────────────────────────────────────
   {
-    id: "bol",
-    title: "BOL (Break Your Stage Fear)",
+    id: "manomitra",
+    title: "Manomitra",
     description:
-      "BOL is an AI-powered public speaking coach that helps students and professionals overcome stage fear through speech analysis, confidence scoring, and personalized feedback for continuous improvement.",
+      "An offline-first cognitive care prototype with memory games, multilingual voice guidance, and a dashboard for family caregivers.",
     longDescription:
-      "BOL is an AI-powered public speaking coach that helps students and professionals overcome stage fear through speech analysis, confidence scoring, and personalized feedback for continuous improvement.",
-    technologies: ["HTML", "CSS", "JavaScript", "AI Speech Recognition","gemini flash 2.5","deepgram",],
+      "Built with Team Paradox for Axis HackSprint 2.0. Manomitra combines a React progressive web app, an Express API, and a Python service that adapts the difficulty of five cognitive games. The app supports daily routines and familiar photos, while caregivers can review activity and reminders.",
+    technologies: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "FastAPI",
+      "IndexedDB",
+    ],
     achievements: [
-  "Engineered an AI-driven speech analysis system for confidence and communication assessment",
-  "Generated personalized confidence scores and actionable feedback from speech patterns",
-  "Integrated Deepgram speech recognition with Gemini Flash for automated performance analysis",
-  "Built a structured practice workflow for continuous public speaking improvement",
-],
-    image: "/images/projects/bol.webp",
-    github: "https://github.com/sakshamcreates/Bol-Labs",
-    liveUrl: "https://bolcoach.com",
+      "Second Runner-Up at Axis HackSprint 2.0, a national-level hackathon",
+      "Contributed offline storage, multilingual speech utilities, and an API for adaptive game difficulty",
+    ],
+    image: "/images/projects/manomitra.svg",
+    github: "https://github.com/sakshamcreates/Manomitra_axis-hacksprint-2.0",
+    liveUrl: "https://manomitra-alpha.vercel.app/",
     featured: true,
-    status: "Developed",
+    status: "Hackathon Prototype",
     badge: "Featured Project",
   },
   {
@@ -47,17 +53,25 @@ export const projects: Project[] = [
       "A premium personal portfolio showcasing my projects, skills, achievements, and journey with modern UI, smooth animations, and responsive design.",
     longDescription:
       "A premium personal portfolio showcasing my projects, skills, achievements, and journey with modern UI, smooth animations, and responsive design. The site features smooth animations, a unique dark mode experience with Three.js stars animation, and a responsive design that works across all devices.",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion","Node.js","Vite","React"],
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Node.js",
+      "Vite",
+      "React",
+    ],
     achievements: [
-  "Architected a component-based portfolio using Next.js and TypeScript for maintainable development",
-  "Implemented interactive animations and page transitions using Framer Motion",
-  "Integrated Three.js to create a dynamic 3D star-field background and immersive UI experience",
-  "Built responsive layouts optimized for consistent performance across desktop and mobile",
-],
+      "Architected a component-based portfolio using Next.js and TypeScript for maintainable development",
+      "Implemented interactive animations and page transitions using Framer Motion",
+      "Integrated Three.js to create a dynamic 3D star-field background and immersive UI experience",
+      "Built responsive layouts optimized for consistent performance across desktop and mobile",
+    ],
     image: "/images/projects/portfolio.webp",
     github: "https://github.com/sakshamcreates/saksham_singh_portfolio",
     liveUrl: "https://devsaksham.netlify.app/",
-    featured: false,
+    featured: true,
     status: "Completed",
   },
   {
@@ -67,18 +81,54 @@ export const projects: Project[] = [
       "ReValue is an electronics recommerce platform that helps users maximize the value of used devices through resale, auctions, component recovery, repair, and scrap pickup.",
     longDescription:
       "ReValue is an electronics recommerce platform that helps users maximize the value of used devices through resale, auctions, component recovery, repair, and scrap pickup. A device photo is classified by an ONNX-served vision model, and the result feeds a valuation engine that recommends the best recovery route, while a Node.js/Express API handles marketplace listings, live auctions, matching, and pickup scheduling.",
-    technologies: ["React", "Vite", "Express.js","node.js", "FastAPI", "ONNX Runtime","Multer for image uploads","node.js"],
+    technologies: [
+      "React",
+      "Vite",
+      "Express.js",
+      "node.js",
+      "FastAPI",
+      "ONNX Runtime",
+      "Multer for image uploads",
+      "node.js",
+    ],
     achievements: [
-  "Built an AI-driven device classification and valuation pipeline using ONNX Runtime",
-  "Developed automated recovery recommendations based on device condition and estimated value",
-  "Implemented marketplace listings, live auctions, bidding, and end-to-end recovery workflows",
-  "Built a unified recovery engine to route devices across resale, repair, component recovery, and scrap based on value and condition",
-],
+      "Built an AI-driven device classification and valuation pipeline using ONNX Runtime",
+      "Developed automated recovery recommendations based on device condition and estimated value",
+      "Implemented marketplace listings, live auctions, bidding, and end-to-end recovery workflows",
+      "Built a unified recovery engine to route devices across resale, repair, component recovery, and scrap based on value and condition",
+    ],
     image: "/images/projects/revalue.webp",
     github: "https://github.com/sakshamcreates/IIIT-ALAHABAD",
     liveUrl: "https://revaluee.netlify.app/",
     featured: true,
     status: "Completed",
+  },
+  {
+    id: "bol",
+    title: "BOL (Break Your Stage Fear)",
+    description:
+      "BOL is an AI-powered public speaking coach that helps students and professionals overcome stage fear through speech analysis, confidence scoring, and personalized feedback for continuous improvement.",
+    longDescription:
+      "BOL is an AI-powered public speaking coach that helps students and professionals overcome stage fear through speech analysis, confidence scoring, and personalized feedback for continuous improvement.",
+    technologies: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "AI Speech Recognition",
+      "gemini flash 2.5",
+      "deepgram",
+    ],
+    achievements: [
+      "Engineered an AI-driven speech analysis system for confidence and communication assessment",
+      "Generated personalized confidence scores and actionable feedback from speech patterns",
+      "Integrated Deepgram speech recognition with Gemini Flash for automated performance analysis",
+      "Built a structured practice workflow for continuous public speaking improvement",
+    ],
+    image: "/images/projects/bol.webp",
+    github: "https://github.com/sakshamcreates/Bol-Labs",
+    liveUrl: "https://bolcoach.com",
+    featured: true,
+    status: "Developed",
   },
   {
     id: "college-lens",
@@ -99,5 +149,4 @@ export const projects: Project[] = [
     featured: true,
     status: "Completed",
   },
-  
 ];
