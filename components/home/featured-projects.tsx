@@ -7,7 +7,7 @@ import { projects } from "@/data/projects";
 import { ProjectCard } from "@/components/projects/project-card";
 import Link from "next/link";
 
-const featuredProjects = projects.filter((project) => project.featured);
+const featuredProjects = projects.filter((project) => project.featured).slice(0, 3);
 
 export function FeaturedProjects() {
   return (
